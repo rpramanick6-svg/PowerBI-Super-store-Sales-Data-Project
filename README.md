@@ -70,22 +70,6 @@ This dashboard can be used by analysts, managers, or decision-makers to:
 - Monitor shipping volume and shipping cost behavior
 - Identify operational and commercial insights from a single reporting interface
 
-## Repository Structure
-
-You can organize the repository like this:
-
-```bash
-Superstore-Data-Dashboard/
-├── README.md
-├── Superstoredata-dashboard_f.pptx
-├── screenshots/
-│   ├── sales-analysis-dashboard.png
-│   ├── product-analysis-dashboard.png
-│   └── shipping-analysis-dashboard.png
-└── dataset/
-    └── superstore-data.csv
-```
-
 ## How to Use
 
 1. Download or clone the repository.
@@ -109,9 +93,4 @@ Superstore-Data-Dashboard/
 - Publish the dashboard with a live Power BI service link
 - Add the original `.pbix` file and dataset for reproducibility
 
-## Author
-Rajnarayan Pramanick
 
-***
-
-If you are uploading this to GitHub, save this file as `README.md` in the root of your repository.
